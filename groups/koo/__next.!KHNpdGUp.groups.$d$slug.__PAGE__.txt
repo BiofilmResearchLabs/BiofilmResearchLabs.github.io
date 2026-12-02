@@ -1,0 +1,223 @@
+1:"$Sreact.fragment"
+2:I[591,["500","static/chunks/500-b13bb91f5a6311b6.js","327","static/chunks/327-af9c0fb9feeac812.js","408","static/chunks/408-2400f33ab604ed30.js","183","static/chunks/183-7dd198f8486ac0de.js","78","static/chunks/app/(site)/groups/%5Bslug%5D/page-c3b3a9c1706f1b45.js"],"Header"]
+3:I[2670,["500","static/chunks/500-b13bb91f5a6311b6.js","327","static/chunks/327-af9c0fb9feeac812.js","408","static/chunks/408-2400f33ab604ed30.js","183","static/chunks/183-7dd198f8486ac0de.js","78","static/chunks/app/(site)/groups/%5Bslug%5D/page-c3b3a9c1706f1b45.js"],"GroupView"]
+4:T89f,
+    query groupPage($relativePath: String!) {
+  group(relativePath: $relativePath) {
+    ...SiteGroup
+  }
+  personConnection(first: 500) {
+    edges {
+      node {
+        ...SitePerson
+      }
+    }
+  }
+}
+    
+    fragment SiteGroup on Group {
+  __typename
+  id
+  _sys {
+    filename
+  }
+  name
+  shortName
+  leadPi {
+    ...SitePerson
+  }
+  statement
+  intro
+  established
+  heroMedia {
+    ...SiteMedia
+  }
+  whyItMatters {
+    heading
+    body
+    sources
+  }
+  researchIntro
+  directions {
+    number
+    title
+    question
+    description
+    keywords
+    preface
+    image {
+      ...SiteMedia
+    }
+  }
+  feature {
+    heading
+    body
+    image {
+      ...SiteMedia
+    }
+  }
+  methodsStatement
+  methodsKeywords
+  projects {
+    heading
+    body
+    publications
+  }
+  methods {
+    title
+    tags
+    description
+  }
+  featuredNews {
+    item {
+      ... on News {
+        __typename
+        id
+        _sys {
+          filename
+        }
+        title
+        date
+        confirmed
+        source
+        link
+      }
+    }
+  }
+  discoveriesStyle
+  featuredDiscoveries {
+    discovery {
+      ...SiteDiscovery
+    }
+  }
+  publications {
+    publication
+    image {
+      ...SiteMedia
+    }
+  }
+  joinText
+  contactConfirmed
+  contactEmail
+  contactLabel
+  seoTitle
+  seoDescription
+  seoKeywords
+}
+    
+
+    fragment SitePerson on Person {
+  __typename
+  id
+  _sys {
+    filename
+  }
+  name
+  listing
+  order
+  role
+  degrees
+  team
+  group
+  portrait
+  bio
+  currentPosition
+  currentInstitution
+  links {
+    label
+    url
+  }
+  showLinks
+  pi {
+    title
+    affiliations
+    summary
+    profile
+    fullProfile
+    groupPage
+    links {
+      label
+      url
+    }
+    researchAreas
+    themes
+    awards {
+      year
+      title
+      organization
+    }
+  }
+}
+    
+
+    fragment SiteMedia on Media {
+  __typename
+  id
+  _sys {
+    filename
+  }
+  type
+  src
+  posterSrc
+  alt
+  caption
+  credit
+}
+    
+
+    fragment SiteDiscovery on Discovery {
+  __typename
+  id
+  _sys {
+    filename
+  }
+  title
+  year
+  published
+  summary
+  detailSummary
+  homepageSummary
+  source
+  sourceUrl
+  publication
+  researchThemes
+  coverageLinks {
+    label
+    url
+  }
+  image {
+    ...SiteMedia
+  }
+}
+    8:X
+d:X
+d:C
+0:{"buildId":"XTcD3equZ6AXss3VQlo-2","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page","children":[["$","$L2",null,{"design":"editorial"}],["$","main",null,{"id":"main-content","tabIndex":-1,"children":["$","$L3",null,{"query":"$4","variables":{"relativePath":"koo.md"},"data":{"group":{"__typename":"Group","id":"content/groups/koo.md","_sys":{"filename":"koo"},"name":"Koo Research Group","shortName":"Koo Group","leadPi":{"__typename":"Person","id":"content/people/hyun-michel-koo.md","_sys":{"filename":"hyun-michel-koo"},"name":"Hyun (Michel) Koo","listing":"pi","order":10,"role":"Professor","degrees":"DDS, MS, PhD","team":null,"group":"koo","portrait":"/images/people/hyun-michel-koo.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/hyun-michel-koo/"}],"showLinks":false,"pi":{"title":"Professor, Penn Dental Medicine · Co-Founding Director, CiPD","affiliations":["University of Pennsylvania","Penn Dental Medicine"],"summary":"Studies pathogenic biofilms and develops nanomaterial-, nanoparticle-, and robotics-based approaches for precision diagnosis, targeted therapy, and biofilm control.","profile":"Hyun (Michel) Koo is a dentist-scientist and inventor studying pathogenic biofilms and building nanomaterial, nanozyme, therapeutic, and robotic systems for precision diagnosis and control.","fullProfile":"Hyun (Michel) Koo is a dentist-scientist and inventor whose research focuses on pathogenic biofilms and the development of precision technologies to detect, target, and control them. His work integrates microbiology with engineering, nanotechnology, materials science, imaging, and robotics to address biofilm infections that are difficult to access or treat using conventional approaches. Recent efforts center on catalytic nanoparticles and nanozymes, adaptive microrobotic systems, and targeted therapeutic platforms capable of navigating complex biological environments, removing or sampling biofilms, and delivering localized treatment.","groupPage":"koo","links":[{"label":"Penn faculty page","url":"https://www.dental.upenn.edu/faculty/hyun-michel-koo/"}],"researchAreas":null,"themes":null,"awards":null}},"statement":"We study how harmful biofilms form and cause disease, then use what we learn to design better ways to detect, reach, and treat them.","intro":"The group combines microbiology with imaging, materials, nanotechnology, and robotics, with a strong focus on problems that are difficult to solve with conventional treatment.","established":null,"heroMedia":{"__typename":"Media","id":"content/media/h4f-koo-adaptive-oral-microrobots.json","_sys":{"filename":"h4f-koo-adaptive-oral-microrobots"},"type":"image","src":"/images/scientific/adaptive-oral-microrobots-penn.webp","posterSrc":null,"alt":"Infographic showing microrobots navigating diverse oral environments","caption":"Microrobots designed for diverse oral environments and targeted therapy.","credit":"Melissa Pappas / Penn Engineering; Penn Dental Medicine"},"whyItMatters":null,"researchIntro":null,"directions":[{"number":"01","title":"Pathogenic Biofilm Biology & Spatial Ecology","question":"How do microbial interactions and spatial organization enable biofilms to cause disease?","description":"Biofilms are structured communities, not just layers of microbes. We study how cells, extracellular matrix, and the surrounding environment are organized in space, and how that organization helps biofilms persist and cause disease.","keywords":null,"preface":null,"image":null},{"number":"02","title":"Nanozymes & Catalytic Therapeutics","question":"Can engineered catalytic materials selectively disrupt pathogenic biofilms?","description":"We design catalytic nanomaterials that can act directly inside biofilms. A major focus is nanozymes — materials with enzyme-like activity that can generate antimicrobial effects where they are needed.","keywords":null,"preface":null,"image":null},{"number":"03","title":"Microrobotics & Adaptive Biofilm Intervention","question":"How can robotic systems reach and treat biofilms in places conventional approaches cannot?","description":"Some biofilms sit in irregular or confined spaces that are difficult to reach. We build small-scale robotic systems that can move through these environments, deliver treatment, disrupt biofilms, and help remove them.","keywords":null,"preface":null,"image":null},{"number":"04","title":"Precision Diagnostics & Translation","question":"How can we turn biofilm research into better tools for diagnosis and treatment?","description":"We work to turn biofilm biology and engineering into practical tools for sampling, detection, and treatment, and test them in models that better reflect real oral disease.","keywords":null,"preface":null,"image":null}],"feature":null,"methodsStatement":null,"methodsKeywords":null,"projects":null,"methods":[{"title":"Understanding the Biofilm","tags":"Microbiology · imaging · quantitative analysis","description":"We use microbiology and imaging to learn how pathogenic biofilms are built and how they behave."},{"title":"Engineering the Intervention","tags":"Nanotechnology · materials science · catalysis · robotics","description":"We use catalytic materials, nanotechnology, and robotics to create systems that can reach and act on biofilms with greater precision."},{"title":"Moving Toward Translation","tags":"Disease models · interdisciplinary collaboration","description":"We test promising approaches in increasingly realistic disease models, with the goal of moving useful technologies closer to oral healthcare."}],"featuredNews":null,"discoveriesStyle":"features","featuredDiscoveries":[{"discovery":{"__typename":"Discovery","id":"content/discoveries/microrobots-navigate-oral-environments.md","_sys":{"filename":"microrobots-navigate-oral-environments"},"title":"Microrobots can work across the mouth’s difficult spaces","year":"2025","published":true,"summary":"Magnetic microrobots can move across different oral surfaces and through confined spaces, including areas that are difficult to reach with conventional tools. The work points toward more targeted ways to deliver treatment, collect samples, and remove biofilm.","detailSummary":"Treating biofilms is especially difficult when they form on irregular surfaces or deep inside narrow spaces. BRL researchers and collaborators developed microrobotic systems designed to move through these environments rather than simply act from a fixed position.\n\nBy controlling how the robots move, the team showed that they could navigate across different oral settings and bring treatment closer to where it is needed.","homepageSummary":"Adaptive microrobots can move across different oral surfaces and through confined spaces, creating new possibilities for targeted treatment, delivery, and removal.","source":"Penn Today","sourceUrl":"https://penntoday.upenn.edu/news/microrobots-navigate-diverse-oral-environments-deliver-therapies","publication":"ren-babeer-microrobotics-2022","researchThemes":["navigation","control"],"coverageLinks":null,"image":{"__typename":"Media","id":"content/media/h4f-koo-adaptive-oral-microrobots.json","_sys":{"filename":"h4f-koo-adaptive-oral-microrobots"},"type":"image","src":"/images/scientific/adaptive-oral-microrobots-penn.webp","posterSrc":null,"alt":"Infographic showing microrobots navigating diverse oral environments","caption":"Microrobots designed for diverse oral environments and targeted therapy.","credit":"Melissa Pappas / Penn Engineering; Penn Dental Medicine"}}},{"discovery":{"__typename":"Discovery","id":"content/discoveries/spatial-biogeography-and-caries.md","_sys":{"filename":"spatial-biogeography-and-caries"},"title":"Caries is shaped by where microbes live","year":"2020","published":true,"summary":"Three-dimensional mapping of dental plaque revealed that cavity-associated microbes occupy distinct spatial neighborhoods. Their location helps create acidic microenvironments linked to enamel damage.","detailSummary":"Knowing which microbes are present in dental plaque does not fully explain why disease develops in one place and not another.\n\nBy mapping intact plaque communities in three dimensions, BRL researchers showed that caries-associated microbes form highly organized spatial patterns. These microbial neighborhoods are linked to localized acidic conditions and enamel demineralization, showing that location within a biofilm can be as important as microbial identity.","homepageSummary":"Three-dimensional mapping showed that microbes in dental plaque occupy distinct spatial neighborhoods linked to local acidity and tooth decay.","source":"Penn Dental Medicine / PNAS","sourceUrl":"https://pubmed.ncbi.nlm.nih.gov/32424080/","publication":"koo-kim-spatial-mapping-caries-2020","researchThemes":["organization","interactions"],"coverageLinks":null,"image":null}},{"discovery":{"__typename":"Discovery","id":"content/discoveries/catalytic-antimicrobial-robots.md","_sys":{"filename":"catalytic-antimicrobial-robots"},"title":"A robot that can kill, break down, and remove biofilm","year":"2019","published":true,"summary":"Catalytic antimicrobial robots combine chemical activity with magnetic control to kill bacteria, break apart the protective biofilm matrix, and physically remove the remaining material.","detailSummary":"Killing bacteria is only part of the challenge in treating a biofilm. The extracellular matrix can remain attached to a surface, protecting surviving cells and leaving material behind.\n\nBRL researchers developed magnetically controlled catalytic robots that combine several steps in one system: killing bacteria, degrading the biofilm matrix, and physically collecting or removing the debris.","homepageSummary":"Catalytic antimicrobial robots combined chemistry and magnetic control to kill bacteria, break down biofilm matrix, and remove the fragmented material from difficult oral surfaces.","source":"Penn Dental Medicine / Science Robotics","sourceUrl":"https://www.dental.upenn.edu/news-events/2019/04/25/research-from-lab-of-dr-michel-koo-led-to-microbe-killing-robots-for-biofilm-elimination/","publication":"koo-hwang-catalytic-antimicrobial-robots-2019","researchThemes":["control"],"coverageLinks":null,"image":{"__typename":"Media","id":"content/media/h4f-shared-catalytic-robots.json","_sys":{"filename":"h4f-shared-catalytic-robots"},"type":"image","src":"/images/scientific/catalytic-robots-brl.webp","posterSrc":null,"alt":"Catalytic antimicrobial robots for biofilm removal","caption":"Catalytic antimicrobial robots for biofilm removal.","credit":"Biofilm Research Laboratories; Geelsu Hwang et al."}}}],"publications":[{"publication":"koo-tran-nanozyme-microrobots-2026","image":{"__typename":"Media","id":"content/media/h4f-koo-fungal-biofilm-before-after.json","_sys":{"filename":"h4f-koo-fungal-biofilm-before-after"},"type":"image","src":"/images/scientific/fungal-biofilm-before-after-penn.webp","posterSrc":null,"alt":"Before-and-after fluorescence images of fungal biofilm treatment","caption":"Fluorescence imaging of fungal biofilm before and after nanorobotic treatment.","credit":"Min Jun Oh and Seokyoung Yoon; Penn Today"}},{"publication":"koo-tran-nanozyme-microcapsules-2025","image":null},{"publication":"koo-huang-iron-oxide-stannous-fluoride-2023","image":null},{"publication":"koo-liu-ferumoxytol-2021","image":null},{"publication":"koo-kim-spatial-mapping-caries-2020","image":null},{"publication":"koo-hwang-catalytic-antimicrobial-robots-2019","image":null}],"joinText":"Explore opportunities to work across biofilm biology, nanomaterials, robotics, and translation.","contactConfirmed":false,"contactEmail":null,"contactLabel":"Contact details pending human approval","seoTitle":"Koo Research Group | Penn Dental Medicine","seoDescription":"The Koo Research Group at the University of Pennsylvania is an independent research group within Biofilm Research Laboratories.","seoKeywords":["Koo Research Group","Koo Lab","University of Pennsylvania","Penn Dental Medicine","biofilms"]},"personConnection":{"edges":[{"node":{"__typename":"Person","id":"content/people/alexandra-rubin-cocco.md","_sys":{"filename":"alexandra-rubin-cocco"},"name":"Alexandra Rubin Cocco","listing":"alumni","order":50,"role":"PhD Candidate","degrees":"DDS, PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":null,"currentInstitution":"Federal University of Pelotas, Brazil","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/amanda-r-watkins.md","_sys":{"filename":"amanda-r-watkins"},"name":"Amanda R. Watkins","listing":"alumni","order":60,"role":"PhD Candidate","degrees":"VMD, DACVS-LA","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Research Associate","currentInstitution":"Penn's New Bolton Center","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/amauri-j-paula.md","_sys":{"filename":"amauri-j-paula"},"name":"Amauri J. Paula","listing":"alumni","order":130,"role":"Visiting Professor","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Assistant Professor","currentInstitution":"Universidade Federal do Ceará, Brazil","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/chrissie-nadasinee-jaruchotiratanasakul.md","_sys":{"filename":"chrissie-nadasinee-jaruchotiratanasakul"},"name":"Chrissie (Nadasinee) Jaruchotiratanasakul","listing":"current","order":70,"role":"Endodontics Resident and DScD Student","degrees":"DDS","team":"graduate/dental student","group":"koo","portrait":"/images/people/chrissie-nadasinee-jaruchotiratanasakul.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/edward-steager.md","_sys":{"filename":"edward-steager"},"name":"Edward Steager","listing":"pi","order":30,"role":"Research Assistant Professor","degrees":"PhD","team":null,"group":"brl","portrait":"/images/people/edward-steager.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.engineering.upenn.edu/faculty-directory/edward-steager/"}],"showLinks":false,"pi":{"title":"Research Assistant Professor, Penn Engineering","affiliations":["University of Pennsylvania","Penn Dental Medicine"],"summary":"Develops microrobotic and engineered systems for navigating complex environments, manipulating biofilms, and enabling precision diagnostics and treatment.","profile":"Edward Steager is an engineer and roboticist developing small-scale robotic systems for complex environments, with applications in precision biofilm diagnostics, targeted delivery, and therapy.","fullProfile":"Edward Steager is an engineer and roboticist whose research applies small-scale robotic and engineered systems to challenges in biofilm control and precision medicine. His work focuses on technologies that can navigate complex environments, access difficult-to-reach spaces, and perform controlled diagnostic or therapeutic tasks. Within Biofilm Research Laboratories, he collaborates across engineering and dental medicine to develop microrobotic approaches for biofilm removal, sampling, targeted delivery, and treatment across the diverse hard, soft, and fluid environments of the oral cavity.","groupPage":"none","links":[{"label":"Penn faculty page","url":"https://www.engineering.upenn.edu/faculty-directory/edward-steager/"},{"label":"ORCID","url":"https://orcid.org/0000-0003-3078-5868"}],"researchAreas":null,"themes":null,"awards":null}}},{"node":{"__typename":"Person","id":"content/people/geelsu-hwang.md","_sys":{"filename":"geelsu-hwang"},"name":"Geelsu Hwang","listing":"alumni","order":10,"role":"Postdoctoral Researcher","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Associate Professor","currentInstitution":"Penn Dental Medicine; Division of Restorative Dentistry","links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/geelsu-hwang/"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/hong-huy-tran.md","_sys":{"filename":"hong-huy-tran"},"name":"Hong-Huy Tran","listing":"current","order":30,"role":"Postdoctoral Researcher","degrees":"PhD","team":"postdoctoral researcher","group":"koo","portrait":"/images/people/hong-huy-tran.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/hyun-michel-koo.md","_sys":{"filename":"hyun-michel-koo"},"name":"Hyun (Michel) Koo","listing":"pi","order":10,"role":"Professor","degrees":"DDS, MS, PhD","team":null,"group":"koo","portrait":"/images/people/hyun-michel-koo.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/hyun-michel-koo/"}],"showLinks":false,"pi":{"title":"Professor, Penn Dental Medicine · Co-Founding Director, CiPD","affiliations":["University of Pennsylvania","Penn Dental Medicine"],"summary":"Studies pathogenic biofilms and develops nanomaterial-, nanoparticle-, and robotics-based approaches for precision diagnosis, targeted therapy, and biofilm control.","profile":"Hyun (Michel) Koo is a dentist-scientist and inventor studying pathogenic biofilms and building nanomaterial, nanozyme, therapeutic, and robotic systems for precision diagnosis and control.","fullProfile":"Hyun (Michel) Koo is a dentist-scientist and inventor whose research focuses on pathogenic biofilms and the development of precision technologies to detect, target, and control them. His work integrates microbiology with engineering, nanotechnology, materials science, imaging, and robotics to address biofilm infections that are difficult to access or treat using conventional approaches. Recent efforts center on catalytic nanoparticles and nanozymes, adaptive microrobotic systems, and targeted therapeutic platforms capable of navigating complex biological environments, removing or sampling biofilms, and delivering localized treatment.","groupPage":"koo","links":[{"label":"Penn faculty page","url":"https://www.dental.upenn.edu/faculty/hyun-michel-koo/"}],"researchAreas":null,"themes":null,"awards":null}}},{"node":{"__typename":"Person","id":"content/people/indira-m-g-cavalcanti.md","_sys":{"filename":"indira-m-g-cavalcanti"},"name":"Indira M. G. Cavalcanti","listing":"alumni","order":20,"role":"Postdoctoral Fellow","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Medical Data Manager","currentInstitution":"Relu BV, Belgium","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/jessica-bem.md","_sys":{"filename":"jessica-bem"},"name":"Jessica Bem","listing":"alumni","order":70,"role":"PhD Candidate","degrees":"DDS, M Sc","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":null,"currentInstitution":"University of São Paulo","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/jiayi-eva-kang.md","_sys":{"filename":"jiayi-eva-kang"},"name":"Jiayi (Eva) Kang","listing":"current","order":110,"role":"Research Assistant","degrees":"BS","team":"research staff","group":"ren","portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":null,"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/justin-curtiss.md","_sys":{"filename":"justin-curtiss"},"name":"Justin Curtiss","listing":"current","order":80,"role":"PhD Candidate","degrees":"MS","team":"graduate/dental student","group":"shared","portrait":"/images/people/justin-curtiss.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/lizeng-gao.md","_sys":{"filename":"lizeng-gao"},"name":"Lizeng Gao","listing":"alumni","order":30,"role":"Postdoctoral Fellow","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Professor","currentInstitution":"Institute of Biophysics, Chinese Academy of Sciences, China","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/matteo-tizzano.md","_sys":{"filename":"matteo-tizzano"},"name":"Matteo Tizzano","listing":"current","order":120,"role":"Research Technician","degrees":"BS","team":"research staff","group":"ren","portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":null,"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/min-jun-oh.md","_sys":{"filename":"min-jun-oh"},"name":"Min Jun Oh","listing":"alumni","order":40,"role":"Postdoctoral Fellow","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Staff Engineer, Device Solutions (Semiconductor)","currentInstitution":"Samsung Electronics, South Korea","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/mousa-younesi.md","_sys":{"filename":"mousa-younesi"},"name":"Mousa Younesi","listing":"current","order":10,"role":"Research Associate","degrees":"PhD","team":"research associate","group":"koo","portrait":"/images/people/mousa-younesi.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/mousa-younesi-phd/"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/nigel-steager.md","_sys":{"filename":"nigel-steager"},"name":"Nigel Steager","listing":"current","order":130,"role":"Research Assistant","degrees":null,"team":"undergraduate researcher","group":"ren","portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":null,"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/nil-pandey.md","_sys":{"filename":"nil-pandey"},"name":"Nil Pandey","listing":"current","order":40,"role":"Postdoctoral Fellow","degrees":"PhD","team":"postdoctoral researcher","group":"koo","portrait":"/images/people/nil-pandey.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.med.upenn.edu/apps/faculty/index.php/g275/p9581415"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/nolan-wen.md","_sys":{"filename":"nolan-wen"},"name":"Nolan Wen","listing":"current","order":90,"role":"DMD Candidate","degrees":null,"team":"graduate/dental student","group":"shared","portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/oluwafemi-ligan.md","_sys":{"filename":"oluwafemi-ligan"},"name":"Oluwafemi Ligan","listing":"alumni","order":80,"role":"PhD Candidate","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/paula-jankowski.md","_sys":{"filename":"paula-jankowski"},"name":"Paula Jankowski","listing":"current","order":100,"role":"DMD Candidate","degrees":null,"team":"graduate/dental student","group":"ren","portrait":null,"bio":null,"currentPosition":null,"currentInstitution":null,"links":null,"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/rodrigo-alex-arthur.md","_sys":{"filename":"rodrigo-alex-arthur"},"name":"Rodrigo Alex Arthur","listing":"alumni","order":140,"role":"Visiting Professor","degrees":"DDS, MSD, PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Associate Professor","currentInstitution":"Universidade Federal do Rio Grande do Sul, Brazil","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/seokyoung-yoon.md","_sys":{"filename":"seokyoung-yoon"},"name":"Seokyoung Yoon","listing":"alumni","order":90,"role":"PhD Candidate","degrees":"PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Postdoctoral Scientist","currentInstitution":"Cedars-Sinai Medical Center, CA","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/sunghee-lee.md","_sys":{"filename":"sunghee-lee"},"name":"Sunghee Lee","listing":"current","order":60,"role":"Postdoctoral Fellow","degrees":"PhD","team":"postdoctoral researcher","group":"koo","portrait":"/images/people/sunghee-lee.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/thais-de-cassia-negrini.md","_sys":{"filename":"thais-de-cassia-negrini"},"name":"Thais de Cássia Negrini","listing":"alumni","order":150,"role":"PhD Candidate","degrees":"DDS, PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Postdoctoral Researcher","currentInstitution":"Sao Paulo State University, Brazil","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/xiaolei-li.md","_sys":{"filename":"xiaolei-li"},"name":"Xiaolei Li","listing":"current","order":50,"role":"Postdoctoral Fellow","degrees":"DDS, PhD","team":"postdoctoral researcher","group":"koo","portrait":"/images/people/xiaolei-li.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/yong-li.md","_sys":{"filename":"yong-li"},"name":"Yong Li","listing":"alumni","order":120,"role":"Research Specialist / Lab Manager","degrees":"MD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Retired","currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/yu-yu-cheng.md","_sys":{"filename":"yu-yu-cheng"},"name":"Yu-Yu Cheng","listing":"current","order":20,"role":"Research Associate","degrees":"PhD","team":"research associate","group":"koo","portrait":"/images/people/yu-yu-cheng.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/yuan-liu.md","_sys":{"filename":"yuan-liu"},"name":"Yuan Liu","listing":"alumni","order":100,"role":"PhD Candidate","degrees":"DMD, PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":"Assistant Professor, Temple University; Adjunct Assistant Professor, Penn Dental Medicine","currentInstitution":"Temple University Kornberg School of Dentistry; Penn Dental Medicine","links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/yuan-liu-dds-ms-phd/"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/zhenting-xiang.md","_sys":{"filename":"zhenting-xiang"},"name":"Zhenting Xiang","listing":"alumni","order":110,"role":"PhD Candidate","degrees":"DMD, PhD","team":null,"group":null,"portrait":null,"bio":null,"currentPosition":null,"currentInstitution":"Temple University","links":[{"label":"profile","url":"https://www.oralbiofilmresearch.com/members/koo-lab"}],"showLinks":false,"pi":null}},{"node":{"__typename":"Person","id":"content/people/zhi-ren.md","_sys":{"filename":"zhi-ren"},"name":"Zhi Ren","listing":"pi","order":20,"role":"Assistant Professor","degrees":"DMD, PhD","team":null,"group":"ren","portrait":"/images/people/zhi-ren.jpg","bio":null,"currentPosition":null,"currentInstitution":null,"links":[{"label":"profile","url":"https://www.dental.upenn.edu/faculty/zhi-ren-dmd-phd/"}],"showLinks":false,"pi":{"title":"Assistant Professor · Assistant Director for Research & Training, CiPD","affiliations":["University of Pennsylvania","Penn Dental Medicine"],"summary":"Studies how microbes navigate, colonize, and organize into communities, and how these processes shape biofilm function and disease.","profile":"Zhi Ren is a dentist-microbiologist studying navigation, colonization, and native cell architecture, and how microbial behavior scales into organized communities that shape biofilm function and disease.","fullProfile":"Zhi Ren is a dentist-microbiologist investigating how microbes navigate complex environments, establish themselves at specific sites, and organize into communities that influence health and disease. His research asks how the native architecture of microbial cells interacts with surrounding physical environments to shape movement and colonization, and how these individual behaviors scale into the spatial organization and function of microbial communities. His laboratory combines advanced imaging, quantitative physical approaches, computational analysis, and community-wide molecular measurements to study these processes across scales. The oral microbiome serves both as an important disease system and as an experimentally accessible window into broader principles of microbial navigation and colonization in the human body.","groupPage":"ren","links":[{"label":"Penn faculty page","url":"https://www.dental.upenn.edu/faculty/zhi-ren-dmd-phd/"},{"label":"ORCID","url":"https://orcid.org/0000-0002-3553-1958"}],"researchAreas":null,"themes":null,"awards":[{"year":"2026","title":"IADR Joseph Lister Award for New Investigators, First Place (global competition)","organization":"IADR"},{"year":"2024","title":"FEMS Best Early Career Researcher Award","organization":"Federation of European Microbiological Societies"},{"year":"2023","title":"Paula Fives-Taylor Award","organization":"AADOCR Microbiology/Immunology Group"},{"year":"2022","title":"ASM Early Career Symposium Best Presentation Award","organization":"American Society for Microbiology"},{"year":"2022","title":"Colgate-Palmolive Award for Excellence in Oral Health Research","organization":null},{"year":"2021","title":"IADR Hatton Award, Postdoctoral Category","organization":"IADR"},{"year":"2021","title":"AADOCR Hatton Award, Basic Science Category","organization":"AADOCR"}]}}}]}},"approvedImages":["/images/scientific/polymicrobial-aggregates-brl.webp","/media/scientific/interkingdom-walking-nidcr.gif","/images/scientific/interkingdom-leaping-nidcr.webp","/images/scientific/interkingdom-native-saliva-beautiful-biology.webp","/images/scientific/root-canal-press-photo.webp","/images/scientific/ferumoxytol-antibiofilm-schematic-penn.webp","/images/scientific/fungal-biofilm-before-after-penn.webp","/images/scientific/adaptive-oral-microrobots-penn.webp","/images/scientific/shapeshifting-microswarm-penn.webp","/images/scientific/catalytic-robots-brl.webp","/images/scientific/s-sputigena-honeycomb-communication.webp","/images/scientific/nanozyme-microcapsules-graphical-abstract.webp","/images/people/hyun-michel-koo.jpg","/images/people/zhi-ren.jpg","/images/people/edward-steager.jpg","/images/people/mousa-younesi.jpg","/images/people/yu-yu-cheng.jpg","/images/people/hong-huy-tran.jpg","/images/people/nil-pandey.jpg","/images/people/xiaolei-li.jpg","/images/people/sunghee-lee.jpg","/images/people/chrissie-nadasinee-jaruchotiratanasakul.jpg","/images/people/justin-curtiss.jpg"]}]}],"$L5"]}],null,"$L6"]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":"$L9","isPartial":"$@a","staleTime":"$8","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$8","varyParams":"$d"},{"rsc":"$Le","isPartial":"$@f","staleTime":"$8","varyParams":"$d"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$8","varyParams":null},{"rsc":"$L12","isPartial":"$@13","staleTime":"$8","varyParams":"$d"}],"isUpgradeableISRFallback":false,"a":"$@14","rootVaryParams":null,"needsRuntimeRequest":"$@15"}
+16:I[591,["500","static/chunks/500-b13bb91f5a6311b6.js","327","static/chunks/327-af9c0fb9feeac812.js","408","static/chunks/408-2400f33ab604ed30.js","183","static/chunks/183-7dd198f8486ac0de.js","78","static/chunks/app/(site)/groups/%5Bslug%5D/page-c3b3a9c1706f1b45.js"],"Footer"]
+17:I[484,[],"OutletBoundary"]
+18:"$Sreact.suspense"
+1a:I[484,[],"ViewportBoundary"]
+1b:I[484,[],"MetadataBoundary"]
+1c:I[6869,[],"IconMark"]
+1d:I[7121,[],""]
+1e:I[4581,[],""]
+:HL["/_next/static/css/1f2628a3a50c596d.css","style"]
+:HL["/_next/static/css/1c8a07bb5750fb06.css","style"]
+5:["$","$L16",null,{"design":"editorial"}]
+6:["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+9:["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L1b",null,{"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Koo Research Group | Penn Dental Medicine"}],["$","meta","1",{"name":"description","content":"The Koo Research Group at the University of Pennsylvania is an independent research group within Biofilm Research Laboratories."}],["$","meta","2",{"name":"keywords","content":"Koo Research Group,Koo Lab,University of Pennsylvania,Penn Dental Medicine,biofilms"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://biofilmresearchlabs.github.io/groups/koo/"}],["$","meta","5",{"property":"og:title","content":"Koo Research Group | Penn Dental Medicine"}],["$","meta","6",{"property":"og:description","content":"The Koo Research Group at the University of Pennsylvania is an independent research group within Biofilm Research Laboratories."}],["$","meta","7",{"property":"og:url","content":"https://biofilmresearchlabs.github.io/groups/koo/"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Koo Research Group | Penn Dental Medicine"}],["$","meta","11",{"name":"twitter:description","content":"The Koo Research Group at the University of Pennsylvania is an independent research group within Biofilm Research Laboratories."}],["$","link","12",{"rel":"icon","href":"/favicon.ico?603d046c9a6fdfbb","type":"image/x-icon","sizes":"16x16"}],["$","$L1c","13",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+b:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]]}]
+e:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}]}]]}]
+10:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1f2628a3a50c596d.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1c8a07bb5750fb06.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_a645e1 __variable_47ab1b","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"ResearchOrganization\",\"name\":\"Biofilm Research Laboratories\",\"url\":\"https://biofilmresearchlabs.github.io\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"University of Pennsylvania\"}}"}}],["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to main content"}],["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L1d",null,{"parallelRouterKey":"children","template":["$","$L1e",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$10:props:children:1:props:children:props:children:2:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$10:props:children:1:props:children:props:children:2:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$10:props:children:1:props:children:props:children:2:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$10:props:children:1:props:children:props:children:2:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]]}]
+19:null
+15:true
+8:300
+8:C
+14:0
+a:"$undefined"
+c:"$undefined"
+f:"$undefined"
+11:"$undefined"
+13:"$undefined"
+7:"$undefined"
